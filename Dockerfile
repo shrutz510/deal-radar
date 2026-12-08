@@ -1,5 +1,5 @@
 # Deal Radar: standard library only, so the image is just Python plus the source.
-FROM python:3.12-slim
+FROM python:3.13-slim
 
 RUN useradd --create-home --uid 10001 app && mkdir /data && chown app /data
 WORKDIR /app
